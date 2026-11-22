@@ -2,3 +2,21 @@
 A miña primeira referenza será \cite{masa-2020}
 \section{espazos haussdorf e metrizables}
 Caos y fractalidad. Ecuación de Lorenz. Mapas logísticos. Rutas al caos. Sincronización. Dimensiones fractales. Modelos DLA.
+
+En teoría de ec. diff dicimos que aparece unha \bfseries{bifurcación} \normalfont cando para un certo valor dun parámetro da ED o 
+comportamento da solución cambia sustancialmente
+
+lemvremos que é un sist autonomo
+
+Poincaré's mapping: Facemos plot de $p(x_0) = \phi(1,x_0)$ for a first order diff equation $x' = f(t,x)$ where $x(0) =x_0$
+is our initial condition
+\begin{align}
+    \diffp {\phi(t,x_0)}{t} &= f(t,\phi(t,x_0))\Rightarrow \phi(t,x_0) = x_0 + \int_0^t f(s,\phi(s,x_0)) \dd s\\
+    \diffp {\phi(t,x_0)}{x_0} &= 1 + \int_0^t\diffp{f(s,\phi(s,x_0))}{x_0}\cdot \diffp {\phi(s,x_0)}{x_0} \dd s\\
+    &\Rightarrow z(t) = 1 + \int_0^t\diffp{f(s,\phi(s,x_0))}{x_0}\cdot z(s) \dd s\Rightarrow z'(t) = 
+    \diffp{f(t,\phi(t,x_0))}{x_0}\cdot z(s)\\
+    &\Rightarrow z(t) = \exp\left\{ \int_0^t \diffp{f(s,\phi(s,x_0))}{x_0}\dd s \right\} ;\hspace{1em} z(0) = 1 = 1 
+    + \int_0^0\diffp{f(s,\phi(s,x_0))}{x_0}\cdot z(s) \dd s\\
+    &\Rightarrow p'(x_0) = \diffp{\phi(1,x_0)}{x_0} = \exp\left\{ \int_0^1 \diffp{f(s,\phi(s,x_0))}{x_0}\dd s \right\}\\
+    &\Rightarrow p(x_0) = C + \int \exp\left\{ \int_0^1 \diffp{f(s,\phi(s,x_0))}{x_0}\dd s \right\}\ \dd x_0
+\end{align}
