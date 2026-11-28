@@ -1,5 +1,9 @@
 \section{Introducción á topoloxía}
 A miña primeira referenza será \cite{masa-2020}
+<<The discovery of complicated dynamical systems (...) convinced scientist, that simple stable motions such as equilibria or
+periodic solutions ere not always the most important behavior of solutions of differential equations>> \cite{hirsch-2013}
+
+
 \section{espazos haussdorf e metrizables}
 Caos y fractalidad. Ecuación de Lorenz. Mapas logísticos. Rutas al caos. Sincronización. Dimensiones fractales. Modelos DLA.
 
@@ -20,3 +24,6 @@ is our initial condition
     &\Rightarrow p'(x_0) = \diffp{\phi(1,x_0)}{x_0} = \exp\left\{ \int_0^1 \diffp{f(s,\phi(s,x_0))}{x_0}\dd s \right\}\\
     &\Rightarrow p(x_0) = C + \int \exp\left\{ \int_0^1 \diffp{f(s,\phi(s,x_0))}{x_0}\dd s \right\}\ \dd x_0
 \end{align}
+
+e se realmente o poincares map faise ploteando os $p_n(x_0) \sim \phi(n,x_0)$, isto dá un espectro discreto, 
+$p_n(x_0) = \int \exp\left\{ \int_0^n \diffp{f(s,\phi(s,x_0))}{x_0}\dd s \right\}\ \dd x_0$
